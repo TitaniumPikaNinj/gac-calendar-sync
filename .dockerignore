@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.git/
+.env
+credentials.json
+token.json
+*.xlsx
+*.sqlite3
+.DS_Store
